@@ -29,6 +29,7 @@ Hosted platforms (some with open-source cores) that explicitly target agent traj
 - [LangSmith](https://www.langchain.com/langsmith) — Datasets + LLM-as-judge eval over agent traces; tight LangGraph integration.
 - [Langfuse](https://github.com/langfuse/langfuse) — Open-source counterpart with agent-trace observability (MIT).
 - [Braintrust](https://www.braintrust.dev/) — Eval-first dev loop with strong agent-trajectory dataset UX.
+- [Firedrill](https://firedrill.run) — Simulation platform for AI agents. Run any agent against simulated apps, data and people, and see what it did, what went wrong and why.
 
 ## Open-Source Eval Libraries
 
