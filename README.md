@@ -78,6 +78,7 @@ Code-first frameworks built for agent evaluation, drop into a repo and run in CI
 - [AgentBench](https://github.com/THUDM/AgentBench) — 8 environments covering OS, DB, web, code, games.
 - [AgentBoard](https://github.com/hkust-nlp/AgentBoard) — Fine-grained progress-rate metric across domains.
 - [AgentQuest](https://arxiv.org/abs/2404.06411) — Modular framework for measuring agent progress.
+- [Workgrade](https://workgrade.org/) — Multi-turn business tasks where acting without approval can zero a correct answer.
 
 ## Reading & Methodology
 
