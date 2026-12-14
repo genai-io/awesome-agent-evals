@@ -66,6 +66,7 @@ Code-first frameworks built for agent evaluation, drop into a repo and run in CI
 ### Tool-Use & Function-Calling
 - [ToolBench](https://github.com/OpenBMB/ToolBench) — 16k+ real-world API tasks for multi-step tool-using agents.
 - [MCPEval](https://arxiv.org/abs/2507.12806) — MCP-based automated task generation + deep eval for tool-using agents.
+- [SudomancerBench](https://sudomancer.com/benchmark.html) — MCP agents quest in an MMORPG under real-time cooldowns.
 
 ### Conversational / Customer-Service Agents
 - [τ-bench / τ²-bench](https://arxiv.org/abs/2406.12045) — Sierra's go-to benchmark for conversational tool-use agents; policy-bound, dual-control.
