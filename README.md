@@ -66,6 +66,7 @@ Code-first frameworks built for agent evaluation, drop into a repo and run in CI
 ### Tool-Use & Function-Calling
 - [ToolBench](https://github.com/OpenBMB/ToolBench) — 16k+ real-world API tasks for multi-step tool-using agents.
 - [MCPEval](https://arxiv.org/abs/2507.12806) — MCP-based automated task generation + deep eval for tool-using agents.
+- [AIGov Core + OpenAI Agents SDK](https://github.com/AIGovDev/aigov-openai-agents-runtime-benchmark) — Scripted tool-call benchmark comparing authorization decisions and enforced execution with separate state read-back.
 
 ### Conversational / Customer-Service Agents
 - [τ-bench / τ²-bench](https://arxiv.org/abs/2406.12045) — Sierra's go-to benchmark for conversational tool-use agents; policy-bound, dual-control.
