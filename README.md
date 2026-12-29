@@ -29,6 +29,7 @@ Hosted platforms (some with open-source cores) that explicitly target agent traj
 - [LangSmith](https://www.langchain.com/langsmith) — Datasets + LLM-as-judge eval over agent traces; tight LangGraph integration.
 - [Langfuse](https://github.com/langfuse/langfuse) — Open-source counterpart with agent-trace observability (MIT).
 - [Braintrust](https://www.braintrust.dev/) — Eval-first dev loop with strong agent-trajectory dataset UX.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) — Compare n8n mission records while preserving tool outcomes and model observations.
 
 ## Open-Source Eval Libraries
 
