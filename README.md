@@ -48,6 +48,7 @@ Code-first frameworks built for agent evaluation, drop into a repo and run in CI
 - [SWE-bench / SWE-bench Verified](https://www.swebench.com/) — Resolve real GitHub issues end-to-end. The standard.
 - [Terminal-Bench](https://www.tbench.ai/) — Agents operating a real shell across multi-step tasks; v2 ships via Harbor.
 - [LoCoBench-Agent](https://arxiv.org/abs/2511.13998) — Long-context software engineering in an interactive setting.
+- [AI Workflow Benchmark](https://github.com/xmpuspus/ai-workflow-benchmark) — Compares coding workflows on pinned repositories using task checks and saved traces.
 
 ### Web / Browser Agents
 - [WebArena](https://webarena.dev/) — Realistic self-hosted web environments (e-commerce, GitLab, Reddit clone).
